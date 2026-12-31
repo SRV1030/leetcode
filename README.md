@@ -2948,6 +2948,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0886-possible-bipartition](https://github.com/SRV1030/leetcode/tree/master/0886-possible-bipartition) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/SRV1030/leetcode/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/SRV1030/leetcode/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
+| [1791-find-center-of-star-graph](https://github.com/SRV1030/leetcode/tree/master/1791-find-center-of-star-graph) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/SRV1030/leetcode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2467-most-profitable-path-in-a-tree](https://github.com/SRV1030/leetcode/tree/master/2467-most-profitable-path-in-a-tree) |
 | [2477-minimum-fuel-cost-to-report-to-the-capital](https://github.com/SRV1030/leetcode/tree/master/2477-minimum-fuel-cost-to-report-to-the-capital) |
